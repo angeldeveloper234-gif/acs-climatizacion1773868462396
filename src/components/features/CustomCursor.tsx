@@ -58,7 +58,7 @@ export function CustomCursor() {
             style={{ x: cursorX, y: cursorY }}
         >
             <motion.div
-                className="bg-[#E07B2A] rounded-full"
+                className="bg-[#2563EB] rounded-full"
                 style={{ width: CURSOR_SIZE, height: CURSOR_SIZE }}
                 animate={{ scale: isHovering ? HOVER_SCALE : 1 }}
                 transition={{ duration: 0.15 }}

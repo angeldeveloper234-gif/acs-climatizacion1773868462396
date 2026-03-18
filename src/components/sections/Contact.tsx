@@ -30,7 +30,7 @@ export function Contact() {
     };
 
     return (
-        <section id="contact" className="relative py-32 bg-[#0D0C0C] border-t border-white/5">
+        <section id="contact" className="relative py-32 bg-[#020617] border-t border-white/5">
             <div className="container mx-auto px-6 relative z-10">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
                     <div>

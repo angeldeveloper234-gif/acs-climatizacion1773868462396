@@ -35,7 +35,7 @@ function App() {
     return (
         <UserProvider>
             <Router>
-                <div className="relative min-h-screen bg-[#111010] overflow-x-hidden">
+                <div className="relative min-h-screen bg-[#020617] overflow-x-hidden">
                     <div className="noise-bg" />
                     <Navbar />
                     <Routes>

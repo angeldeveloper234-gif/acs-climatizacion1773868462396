@@ -1,4 +1,4 @@
-import { Hero, Gallery, Roadmap, Stats, Features, Testimonials, CTA, Contact } from "@/components/sections";
+import { Hero, Gallery, Roadmap, Stats, Features, Testimonials, CTA, Contact, Products } from "@/components/sections";
 import { CustomCursor } from "@/components/features/CustomCursor";
 import { config } from "@/config";
 
@@ -11,6 +11,7 @@ export function Home() {
             {features.showStats && <Stats />}
             <Features />
             <Roadmap />
+            {features.showProducts && <Products />}
             {features.showGallery && <Gallery />}
             {features.showTestimonials && <Testimonials />}
             <CTA />

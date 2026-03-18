@@ -12,7 +12,7 @@ export function RoadmapBlock() {
     ];
 
     return (
-        <section id="process" className="py-24 bg-[#0D0C0C] relative overflow-hidden border-t border-white/5">
+        <section id="process" className="py-24 bg-[#020617] relative overflow-hidden border-t border-white/5">
             <div className="absolute inset-0 opacity-[0.03]"
                 style={{
                     backgroundImage: `repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(37,99,235,0.5) 40px, rgba(37,99,235,0.5) 41px),
@@ -43,7 +43,7 @@ export function RoadmapBlock() {
                                 transition={{ delay: index * 0.2 }}
                                 className="group relative"
                             >
-                                <div className="bg-[#111010] border border-white/8 p-10 rounded-none hover:border-[#2563EB]/40 transition-all duration-500 overflow-hidden">
+                                <div className="bg-[#020617] border border-white/8 p-10 rounded-none hover:border-[#2563EB]/40 transition-all duration-500 overflow-hidden">
                                     <div className="absolute -top-6 -right-4 text-[120px] font-display font-bold text-white/[0.02] pointer-events-none group-hover:text-[#2563EB]/[0.04] transition-colors leading-none select-none">
                                         {item.step}
                                     </div>

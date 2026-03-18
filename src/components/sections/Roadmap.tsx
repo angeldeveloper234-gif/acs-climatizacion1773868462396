@@ -6,34 +6,34 @@ export function Roadmap() {
     const { roadmap } = config.dynamicContent;
 
     const icons = [
-        <ClipboardList size={28} className="text-[#E07B2A]" />,
-        <Wrench size={28} className="text-[#E07B2A]" />,
-        <CheckCircle2 size={28} className="text-[#E07B2A]" />,
+        <ClipboardList size={28} className="text-[#2563EB]" />,
+        <Wrench size={28} className="text-[#2563EB]" />,
+        <CheckCircle2 size={28} className="text-[#2563EB]" />,
     ];
 
     return (
-        <section id="process" className="py-24 bg-[#0D0C0C] relative overflow-hidden border-t border-white/5">
+        <section id="process" className="py-24 bg-[#020617] relative overflow-hidden border-t border-white/5">
             {/* Background pattern */}
             <div className="absolute inset-0 opacity-[0.03]"
                 style={{
-                    backgroundImage: `repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(224,123,42,0.5) 40px, rgba(224,123,42,0.5) 41px),
-                    repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(224,123,42,0.5) 40px, rgba(224,123,42,0.5) 41px)`
+                    backgroundImage: `repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(37,99,235,0.5) 40px, rgba(37,99,235,0.5) 41px),
+                    repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(37,99,235,0.5) 40px, rgba(37,99,235,0.5) 41px)`
                 }}
             />
 
             <div className="container mx-auto px-6 relative z-10">
                 <div className="text-center mb-20">
-                    <p className="text-[#E07B2A] font-sans text-xs tracking-[0.4em] uppercase font-black mb-4">
+                    <p className="text-[#2563EB] font-sans text-xs tracking-[0.4em] uppercase font-black mb-4">
                         Así Trabajamos
                     </p>
                     <h2 className="text-4xl md:text-7xl font-display text-white tracking-widest">
-                        PROCESO <span className="text-[#E07B2A]">CLARO</span>
+                        PROCESO <span className="text-[#2563EB]">CLARO</span>
                     </h2>
                 </div>
 
                 {/* Connecting line */}
                 <div className="relative">
-                    <div className="absolute top-[52px] left-8 right-8 h-[1px] bg-gradient-to-r from-transparent via-[#E07B2A]/20 to-transparent hidden lg:block" />
+                    <div className="absolute top-[52px] left-8 right-8 h-[1px] bg-gradient-to-r from-transparent via-[#2563EB]/20 to-transparent hidden lg:block" />
 
                     <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 relative z-10">
                         {roadmap.map((item: { step: string; title: string; desc: string }, index: number) => (
@@ -45,24 +45,24 @@ export function Roadmap() {
                                 transition={{ delay: index * 0.2 }}
                                 className="group relative"
                             >
-                                <div className="bg-[#111010] border border-white/8 p-10 rounded-none hover:border-[#E07B2A]/40 transition-all duration-500 overflow-hidden">
+                                <div className="bg-[#0f172a] border border-white/8 p-10 rounded-none hover:border-[#2563EB]/40 transition-all duration-500 overflow-hidden">
                                     {/* Number watermark */}
-                                    <div className="absolute -top-6 -right-4 text-[120px] font-display font-bold text-white/[0.02] pointer-events-none group-hover:text-[#E07B2A]/[0.04] transition-colors leading-none select-none">
+                                    <div className="absolute -top-6 -right-4 text-[120px] font-display font-bold text-white/[0.02] pointer-events-none group-hover:text-[#2563EB]/[0.04] transition-colors leading-none select-none">
                                         {item.step}
                                     </div>
 
                                     <div className="relative z-10">
                                         {/* Step indicator */}
-                                        <div className="w-14 h-14 border border-[#E07B2A]/30 flex items-center justify-center mb-8 group-hover:border-[#E07B2A]/60 group-hover:bg-[#E07B2A]/10 transition-all">
+                                        <div className="w-14 h-14 border border-[#2563EB]/30 flex items-center justify-center mb-8 group-hover:border-[#2563EB]/60 group-hover:bg-[#2563EB]/10 transition-all">
                                             {icons[index]}
                                         </div>
 
                                         <div className="flex items-center gap-3 mb-4">
-                                            <span className="text-[#E07B2A] font-mono text-xs font-black tracking-widest uppercase">PASO {item.step}</span>
-                                            <div className="h-[1px] w-6 bg-[#E07B2A]/40"></div>
+                                            <span className="text-[#2563EB] font-mono text-xs font-black tracking-widest uppercase">PASO {item.step}</span>
+                                            <div className="h-[1px] w-6 bg-[#2563EB]/40"></div>
                                         </div>
 
-                                        <h3 className="text-2xl font-display text-white mb-4 group-hover:text-[#E07B2A] transition-colors tracking-wider">
+                                        <h3 className="text-2xl font-display text-white mb-4 group-hover:text-[#2563EB] transition-colors tracking-wider">
                                             {item.title}
                                         </h3>
 

@@ -16,15 +16,15 @@ export function Hero({ dynamic_city, pain_point_headline }: HeroProps) {
     const displayHeadline = pain_point_headline || specialization.pain;
 
     return (
-        <section className="relative min-h-screen flex items-center pt-24 overflow-hidden bg-[#111010]">
+        <section className="relative min-h-screen flex items-center pt-24 overflow-hidden bg-[#020617]">
             <div className="absolute inset-0 z-0">
                 <img
                     src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2000&auto=format&fit=crop"
                     alt="Industrial HVAC"
                     className="w-full h-full object-cover opacity-20"
                 />
-                <div className="absolute inset-0 bg-gradient-to-r from-[#111010] via-[#111010]/95 to-transparent" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#111010] via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#020617] via-[#020617]/95 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#020617] via-transparent to-transparent" />
                 <div className="texture-overlay" />
             </div>
 

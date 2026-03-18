@@ -16,7 +16,7 @@ export function ReviewCard({ name, role, text, tags, delay = 0 }: ReviewCardProp
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay }}
-            className="bg-[#111010] border border-white/5 p-8 md:p-10 hover:border-[#2563EB]/30 transition-all duration-500 group relative overflow-hidden rounded-none"
+            className="bg-[#020617] border border-white/5 p-8 md:p-10 hover:border-[#2563EB]/30 transition-all duration-500 group relative overflow-hidden rounded-none"
         >
             <Quote
                 size={80}

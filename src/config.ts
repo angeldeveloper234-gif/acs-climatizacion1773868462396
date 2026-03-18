@@ -215,7 +215,7 @@ export const config: Config = {
 
     features: {
         showGallery: true,
-        showProducts: false,
+        showProducts: true,
         showTestimonials: true,
         showFAQ: true,
         showStats: true
@@ -223,26 +223,48 @@ export const config: Config = {
 
     gallery: [
         {
-            title: "Instalación MiniSplit",
+            title: "Instalación Profesional AC",
             category: "Residencial",
-            image: "https://images.unsplash.com/photo-1621905252507-b35239d33fd3?q=80&w=800&auto=format&fit=crop"
+            image: "/gallery/hvac1.png"
         },
         {
-            title: "Mantenimiento Boiler",
+            title: "Mantenimiento Preventivo",
             category: "Servicio",
-            image: "https://images.unsplash.com/photo-1585338107529-13afc5f02586?q=80&w=800&auto=format&fit=crop"
+            image: "/gallery/hvac2.png"
         },
         {
-            title: "Impermeabilización",
-            category: "Exterior",
-            image: "https://images.unsplash.com/photo-1632759138836-d7c390553754?q=80&w=800&auto=format&fit=crop"
+            title: "Instalación de Boiler",
+            category: "Equipamiento",
+            image: "/gallery/hvac3.png"
         },
         {
-            title: "Ductos Industriales",
+            title: "Sistemas Industriales",
             category: "Comercial",
-            image: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=800&auto=format&fit=crop"
+            image: "/gallery/hvac4.png"
         }
     ],
 
-    products: []
+    products: [
+        {
+            id: "p1",
+            name: "MiniSplit Inverter 1.5 Ton",
+            price: "$12,499",
+            desc: "Alta eficiencia energética, tecnología inverter para enfriamiento rápido y silencioso. Incluye control WiFi.",
+            image: "/products/minisplit.png"
+        },
+        {
+            id: "p2",
+            name: "Smart Thermostat Pro",
+            price: "$3,850",
+            desc: "Controla tu clima desde cualquier parte del mundo. Compatible con Alexa y Google Home.",
+            image: "/products/thermostat.png"
+        },
+        {
+            id: "p3",
+            name: "Boiler de Paso Tankless XT",
+            price: "$5,199",
+            desc: "Agua caliente ilimitada y ahorro de gas de hasta un 70%. Diseño compacto y ultra moderno.",
+            image: "/products/tankless.png"
+        }
+    ]
 };

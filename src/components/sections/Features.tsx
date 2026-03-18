@@ -20,7 +20,7 @@ export function Features() {
     };
 
     return (
-        <section id="services" className="py-32 bg-[#111010] border-t border-white/5">
+        <section id="services" className="py-32 bg-[#020617] border-t border-white/5">
             <div className="container mx-auto px-6">
                 <div className="flex flex-col md:flex-row justify-between items-end mb-20">
                     <div className="max-w-2xl">
@@ -44,7 +44,7 @@ export function Features() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: index * 0.15 }}
-                            className="group relative p-12 bg-[#111010] hover:bg-[#161412] transition-all duration-700"
+                            className="group relative p-12 bg-[#020617] hover:bg-[#0f172a] transition-all duration-700"
                         >
                             <span className="font-mono text-[10px] text-[#2563EB] mb-6 block opacity-60 tracking-widest">
                                 SERVICIO {service.id}
